@@ -166,7 +166,8 @@
   "iracing-web:https://www.iracing.com/?p=293108": 1796048046412,
   "steam:1850460852999253": 1796051919090,
   "traxion:https://traxion.gg/?p=110498": 1796051919090,
-  "iracing-web:https://www.iracing.com/?p=293110": 1796056024310
+  "iracing-web:https://www.iracing.com/?p=293110": 1796056024310,
+  "iracing-web:https://www.iracing.com/?p=293124": 1796062895243
  },
  "seededSources": [
   "steamnews:acevo",
@@ -264,6 +265,12 @@
    "kind": "official",
    "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
    "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Development Update: November 2026",
+   "url": "https://www.iracing.com/iracing-development-update-november-2026/"
   }
  ],
  "recent": [
@@ -350,6 +357,13 @@
    "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
    "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/",
    "sentAt": 1796056024310
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Development Update: November 2026",
+   "url": "https://www.iracing.com/iracing-development-update-november-2026/",
+   "sentAt": 1796062895243
   }
  ],
  "lastDigest": "2026-11-30",
