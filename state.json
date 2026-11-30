@@ -163,7 +163,9 @@
   "iracing-web:https://www.iracing.com/?p=293032": 1795645196966,
   "traxion:https://traxion.gg/?p=110356": 1795711941232,
   "steam:1850460852989767": 1795789783578,
-  "iracing-web:https://www.iracing.com/?p=293108": 1796048046412
+  "iracing-web:https://www.iracing.com/?p=293108": 1796048046412,
+  "steam:1850460852999253": 1796051919090,
+  "traxion:https://traxion.gg/?p=110498": 1796051919090
  },
  "seededSources": [
   "steamnews:acevo",
@@ -243,16 +245,21 @@
    "kind": "official",
    "title": "THIS WEEK: 2026 iRacing Winter Derby | Special Event",
    "url": "https://www.iracing.com/this-week-2026-iracing-winter-derby-special-event/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "5 Things You Need to Know About Free Roam in Assetto Corsa EVO",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999253"
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Škoda Motorsport’s official rally sim competition moves to Assetto Corsa Rally",
+   "url": "https://traxion.gg/skoda-motorsports-official-rally-sim-competition-moves-to-assetto-corsa-rally/"
   }
  ],
  "recent": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "THIS WEEK: iRacing Creventic 992 Endurance Cup | Special Event",
-   "url": "https://www.iracing.com/this-week-iracing-creventic-992-endurance-cup-special-event/",
-   "sentAt": 1795445680686
-  },
   {
    "game": "iRacing",
    "kind": "official",
@@ -322,6 +329,20 @@
    "title": "THIS WEEK: 2026 iRacing Winter Derby | Special Event",
    "url": "https://www.iracing.com/this-week-2026-iracing-winter-derby-special-event/",
    "sentAt": 1796048046412
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "5 Things You Need to Know About Free Roam in Assetto Corsa EVO",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999253",
+   "sentAt": 1796051919090
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Škoda Motorsport’s official rally sim competition moves to Assetto Corsa Rally",
+   "url": "https://traxion.gg/skoda-motorsports-official-rally-sim-competition-moves-to-assetto-corsa-rally/",
+   "sentAt": 1796051919090
   }
  ],
  "lastDigest": "2026-11-30",
