@@ -169,7 +169,8 @@
   "iracing-web:https://www.iracing.com/?p=293110": 1796056024310,
   "iracing-web:https://www.iracing.com/?p=293124": 1796062895243,
   "traxion:https://traxion.gg/?p=110511": 1796067137171,
-  "traxion:https://traxion.gg/?p=110524": 1796070196315
+  "traxion:https://traxion.gg/?p=110524": 1796070196315,
+  "iracing-web:https://www.iracing.com/?p=293109": 1796076354928
  },
  "seededSources": [
   "steamnews:acevo",
@@ -285,16 +286,15 @@
    "kind": "advance",
    "title": "iRacing confirms both Croft and Pukekohe tracks are  in active development",
    "url": "https://traxion.gg/iracing-confirms-both-croft-and-pukekohe-tracks-are-in-active-development/"
-  }
- ],
- "recent": [
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "Verstappen Sim Racing, Bleu Mercure Esport collect 2026 IMSA Esports Global Championship titles",
-   "url": "https://www.iracing.com/verstappen-sim-racing-bleu-mercure-esport-collect-2026-imsa-esports-global-championship-titles/",
-   "sentAt": 1795468564333
-  },
+   "title": "This Week in iRacing | December 1st to December 7th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/"
+  }
+ ],
+ "recent": [
   {
    "game": "iRacing",
    "kind": "official",
@@ -385,6 +385,13 @@
    "title": "iRacing confirms both Croft and Pukekohe tracks are  in active development",
    "url": "https://traxion.gg/iracing-confirms-both-croft-and-pukekohe-tracks-are-in-active-development/",
    "sentAt": 1796070196315
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "This Week in iRacing | December 1st to December 7th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/",
+   "sentAt": 1796076354928
   }
  ],
  "lastDigest": "2026-11-30",
