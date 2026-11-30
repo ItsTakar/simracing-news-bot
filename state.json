@@ -167,7 +167,8 @@
   "steam:1850460852999253": 1796051919090,
   "traxion:https://traxion.gg/?p=110498": 1796051919090,
   "iracing-web:https://www.iracing.com/?p=293110": 1796056024310,
-  "iracing-web:https://www.iracing.com/?p=293124": 1796062895243
+  "iracing-web:https://www.iracing.com/?p=293124": 1796062895243,
+  "traxion:https://traxion.gg/?p=110511": 1796067137171
  },
  "seededSources": [
   "steamnews:acevo",
@@ -271,16 +272,15 @@
    "kind": "official",
    "title": "iRacing Development Update: November 2026",
    "url": "https://www.iracing.com/iracing-development-update-november-2026/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Mercedes-AMG’s 2026 F1 title-winning car coming to iRacing",
+   "url": "https://traxion.gg/mercedes-amgs-2026-f1-title-winning-car-coming-to-iracing-in-2027/"
   }
  ],
  "recent": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Dan Amor crowned 2026 FIA F4 Global Esports Championship presented by MOZA Champion",
-   "url": "https://www.iracing.com/dan-amor-crowned-2026-fia-f4-global-esports-championship-presented-by-moza-champion/",
-   "sentAt": 1795458618481
-  },
   {
    "game": "iRacing",
    "kind": "official",
@@ -364,6 +364,13 @@
    "title": "iRacing Development Update: November 2026",
    "url": "https://www.iracing.com/iracing-development-update-november-2026/",
    "sentAt": 1796062895243
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Mercedes-AMG’s 2026 F1 title-winning car coming to iRacing",
+   "url": "https://traxion.gg/mercedes-amgs-2026-f1-title-winning-car-coming-to-iracing-in-2027/",
+   "sentAt": 1796067137171
   }
  ],
  "lastDigest": "2026-11-30",
