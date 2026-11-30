@@ -165,7 +165,8 @@
   "steam:1850460852989767": 1795789783578,
   "iracing-web:https://www.iracing.com/?p=293108": 1796048046412,
   "steam:1850460852999253": 1796051919090,
-  "traxion:https://traxion.gg/?p=110498": 1796051919090
+  "traxion:https://traxion.gg/?p=110498": 1796051919090,
+  "iracing-web:https://www.iracing.com/?p=293110": 1796056024310
  },
  "seededSources": [
   "steamnews:acevo",
@@ -257,6 +258,12 @@
    "kind": "advance",
    "title": "Škoda Motorsport’s official rally sim competition moves to Assetto Corsa Rally",
    "url": "https://traxion.gg/skoda-motorsports-official-rally-sim-competition-moves-to-assetto-corsa-rally/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
+   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/"
   }
  ],
  "recent": [
@@ -343,6 +350,13 @@
    "title": "Škoda Motorsport’s official rally sim competition moves to Assetto Corsa Rally",
    "url": "https://traxion.gg/skoda-motorsports-official-rally-sim-competition-moves-to-assetto-corsa-rally/",
    "sentAt": 1796051919090
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
+   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/",
+   "sentAt": 1796056024310
   }
  ],
  "lastDigest": "2026-11-30",
