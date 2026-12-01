@@ -170,7 +170,8 @@
   "iracing-web:https://www.iracing.com/?p=293124": 1796062895243,
   "traxion:https://traxion.gg/?p=110511": 1796067137171,
   "traxion:https://traxion.gg/?p=110524": 1796070196315,
-  "iracing-web:https://www.iracing.com/?p=293109": 1796076354928
+  "iracing-web:https://www.iracing.com/?p=293109": 1796076354928,
+  "iracing-web:https://www.iracing.com/?p=293231": 1796143196421
  },
  "seededSources": [
   "steamnews:acevo",
@@ -244,15 +245,15 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
- "recent": [
+ "today": [
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "JD Brown survives and wins wild night at Huset’s | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/jd-brown-survives-and-wins-wild-night-at-husets-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-   "sentAt": 1795534815133
-  },
+   "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
+   "url": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/"
+  }
+ ],
+ "recent": [
   {
    "game": "Assetto Corsa Rally",
    "kind": "advance",
@@ -336,6 +337,13 @@
    "title": "This Week in iRacing | December 1st to December 7th, 2026",
    "url": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/",
    "sentAt": 1796076354928
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
+   "url": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/",
+   "sentAt": 1796143196421
   }
  ],
  "lastDigest": "2026-12-01",
