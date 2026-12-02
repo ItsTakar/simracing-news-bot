@@ -171,7 +171,8 @@
   "traxion:https://traxion.gg/?p=110511": 1796067137171,
   "traxion:https://traxion.gg/?p=110524": 1796070196315,
   "iracing-web:https://www.iracing.com/?p=293109": 1796076354928,
-  "iracing-web:https://www.iracing.com/?p=293231": 1796143196421
+  "iracing-web:https://www.iracing.com/?p=293231": 1796143196421,
+  "iracing-web:https://www.iracing.com/?p=293260": 1796254135950
  },
  "seededSources": [
   "steamnews:acevo",
@@ -245,15 +246,15 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
- "recent": [
+ "today": [
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "iRacing Weekly Tune-in | eSports & Community Events | November 26th to December 1st, 2026",
-   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-november-26th-to-december-1st-2026/",
-   "sentAt": 1795645196966
-  },
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-3rd-to-december-7th-2026/"
+  }
+ ],
+ "recent": [
   {
    "game": "Assetto Corsa Rally",
    "kind": "advance",
@@ -330,6 +331,13 @@
    "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
    "url": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/",
    "sentAt": 1796143196421
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-3rd-to-december-7th-2026/",
+   "sentAt": 1796254135950
   }
  ],
  "lastDigest": "2026-12-02",
