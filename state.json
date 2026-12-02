@@ -245,14 +245,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Assetto Corsa Rally",
@@ -346,7 +339,7 @@
    "sentAt": 1796143196421
   }
  ],
- "lastDigest": "2026-12-01",
+ "lastDigest": "2026-12-02",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
