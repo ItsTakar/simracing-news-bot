@@ -173,7 +173,10 @@
   "iracing-web:https://www.iracing.com/?p=293109": 1796076354928,
   "iracing-web:https://www.iracing.com/?p=293231": 1796143196421,
   "iracing-web:https://www.iracing.com/?p=293260": 1796254135950,
-  "yt-lmu:yt:video:UniQe7tQx3U": 1796296091997
+  "yt-lmu:yt:video:UniQe7tQx3U": 1796296091997,
+  "traxion:https://traxion.gg/?p=110659": 1796313241735,
+  "steam:1851095567573159": 1796313241735,
+  "dlc:lmu:4694210": 1796313241735
  },
  "seededSources": [
   "steamnews:acevo",
@@ -242,7 +245,8 @@
    3954020,
    4694190,
    4694200,
-   4906890
+   4906890,
+   4694210
   ],
   "iracing": [],
   "rf2": []
@@ -253,6 +257,24 @@
    "kind": "official",
    "title": "Le Mans Ultimate - V1.5 Update",
    "url": "https://www.youtube.com/watch?v=UniQe7tQx3U"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Le Mans Ultimate: Watkins Glen headlines final US Track Pack DLC",
+   "url": "https://traxion.gg/le-mans-ultimate-watkins-glen-headlines-final-us-track-pack-dlc/"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573159"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Nuevo DLC detectado en Steam: \"Le Mans Ultimate - US Track Pack 3\"",
+   "url": "https://store.steampowered.com/app/4694210/"
   }
  ],
  "recent": [
@@ -346,6 +368,27 @@
    "title": "Le Mans Ultimate - V1.5 Update",
    "url": "https://www.youtube.com/watch?v=UniQe7tQx3U",
    "sentAt": 1796296091997
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Le Mans Ultimate: Watkins Glen headlines final US Track Pack DLC",
+   "url": "https://traxion.gg/le-mans-ultimate-watkins-glen-headlines-final-us-track-pack-dlc/",
+   "sentAt": 1796313241735
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573159",
+   "sentAt": 1796313241735
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Nuevo DLC detectado en Steam: \"Le Mans Ultimate - US Track Pack 3\"",
+   "url": "https://store.steampowered.com/app/4694210/",
+   "sentAt": 1796313241735
   }
  ],
  "lastDigest": "2026-12-03",
