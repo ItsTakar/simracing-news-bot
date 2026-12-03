@@ -176,7 +176,8 @@
   "yt-lmu:yt:video:UniQe7tQx3U": 1796296091997,
   "traxion:https://traxion.gg/?p=110659": 1796313241735,
   "steam:1851095567573159": 1796313241735,
-  "dlc:lmu:4694210": 1796313241735
+  "dlc:lmu:4694210": 1796313241735,
+  "traxion:https://traxion.gg/?p=110678": 1796320058337
  },
  "seededSources": [
   "steamnews:acevo",
@@ -275,16 +276,15 @@
    "kind": "advance",
    "title": "Nuevo DLC detectado en Steam: \"Le Mans Ultimate - US Track Pack 3\"",
    "url": "https://store.steampowered.com/app/4694210/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
+   "url": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/"
   }
  ],
  "recent": [
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Moza partners with FIA’s Assetto Corsa Rally esports competition",
-   "url": "https://traxion.gg/moza-partners-with-fias-assetto-corsa-rally-esports-competition/",
-   "sentAt": 1795711941232
-  },
   {
    "game": "Le Mans Ultimate",
    "kind": "official",
@@ -389,6 +389,13 @@
    "title": "Nuevo DLC detectado en Steam: \"Le Mans Ultimate - US Track Pack 3\"",
    "url": "https://store.steampowered.com/app/4694210/",
    "sentAt": 1796313241735
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
+   "url": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/",
+   "sentAt": 1796320058337
   }
  ],
  "lastDigest": "2026-12-03",
