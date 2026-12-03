@@ -172,7 +172,8 @@
   "traxion:https://traxion.gg/?p=110524": 1796070196315,
   "iracing-web:https://www.iracing.com/?p=293109": 1796076354928,
   "iracing-web:https://www.iracing.com/?p=293231": 1796143196421,
-  "iracing-web:https://www.iracing.com/?p=293260": 1796254135950
+  "iracing-web:https://www.iracing.com/?p=293260": 1796254135950,
+  "yt-lmu:yt:video:UniQe7tQx3U": 1796296091997
  },
  "seededSources": [
   "steamnews:acevo",
@@ -246,7 +247,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate - V1.5 Update",
+   "url": "https://www.youtube.com/watch?v=UniQe7tQx3U"
+  }
+ ],
  "recent": [
   {
    "game": "Assetto Corsa Rally",
@@ -331,6 +339,13 @@
    "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
    "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-3rd-to-december-7th-2026/",
    "sentAt": 1796254135950
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate - V1.5 Update",
+   "url": "https://www.youtube.com/watch?v=UniQe7tQx3U",
+   "sentAt": 1796296091997
   }
  ],
  "lastDigest": "2026-12-03",
