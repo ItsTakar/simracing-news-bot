@@ -177,7 +177,8 @@
   "traxion:https://traxion.gg/?p=110659": 1796313241735,
   "steam:1851095567573159": 1796313241735,
   "dlc:lmu:4694210": 1796313241735,
-  "traxion:https://traxion.gg/?p=110678": 1796320058337
+  "traxion:https://traxion.gg/?p=110678": 1796320058337,
+  "traxion:https://traxion.gg/?p=110757": 1796402737839
  },
  "seededSources": [
   "steamnews:acevo",
@@ -252,7 +253,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Ferrari Purosangue set to make Assetto Corsa EVO debut",
+   "url": "https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut/"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -358,6 +366,13 @@
    "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
    "url": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/",
    "sentAt": 1796320058337
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Ferrari Purosangue set to make Assetto Corsa EVO debut",
+   "url": "https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut/",
+   "sentAt": 1796402737839
   }
  ],
  "lastDigest": "2026-12-04",
