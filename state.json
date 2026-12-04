@@ -252,38 +252,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "Le Mans Ultimate - V1.5 Update",
-   "url": "https://www.youtube.com/watch?v=UniQe7tQx3U"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Le Mans Ultimate: Watkins Glen headlines final US Track Pack DLC",
-   "url": "https://traxion.gg/le-mans-ultimate-watkins-glen-headlines-final-us-track-pack-dlc/"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573159"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Nuevo DLC detectado en Steam: \"Le Mans Ultimate - US Track Pack 3\"",
-   "url": "https://store.steampowered.com/app/4694210/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
-   "url": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Le Mans Ultimate",
@@ -398,7 +367,7 @@
    "sentAt": 1796320058337
   }
  ],
- "lastDigest": "2026-12-03",
+ "lastDigest": "2026-12-04",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
