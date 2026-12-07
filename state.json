@@ -180,7 +180,9 @@
   "traxion:https://traxion.gg/?p=110678": 1796320058337,
   "traxion:https://traxion.gg/?p=110757": 1796402737839,
   "traxion:https://traxion.gg/?p=110825": 1796646581293,
-  "traxion:https://traxion.gg/?p=110842": 1796658682524
+  "traxion:https://traxion.gg/?p=110842": 1796658682524,
+  "yt-lmu:yt:video:5ORaKbdIZi8": 1796662035305,
+  "iracing-web:https://www.iracing.com/?p=293351": 1796662035305
  },
  "seededSources": [
   "steamnews:acevo",
@@ -267,16 +269,21 @@
    "kind": "advance",
    "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
    "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/"
-  }
- ],
- "recent": [
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate - 2026 Christmas Present! 🎄🎁",
+   "url": "https://www.youtube.com/watch?v=5ORaKbdIZi8"
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
-   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/",
-   "sentAt": 1796056024310
-  },
+   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 4 at Eldora Speedway",
+   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-4-at-eldora-speedway/"
+  }
+ ],
+ "recent": [
   {
    "game": "iRacing",
    "kind": "official",
@@ -374,6 +381,20 @@
    "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
    "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/",
    "sentAt": 1796658682524
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Le Mans Ultimate - 2026 Christmas Present! 🎄🎁",
+   "url": "https://www.youtube.com/watch?v=5ORaKbdIZi8",
+   "sentAt": 1796662035305
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 4 at Eldora Speedway",
+   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-4-at-eldora-speedway/",
+   "sentAt": 1796662035305
   }
  ],
  "lastDigest": "2026-12-07",
