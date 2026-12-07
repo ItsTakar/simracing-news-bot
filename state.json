@@ -179,7 +179,8 @@
   "dlc:lmu:4694210": 1796313241735,
   "traxion:https://traxion.gg/?p=110678": 1796320058337,
   "traxion:https://traxion.gg/?p=110757": 1796402737839,
-  "traxion:https://traxion.gg/?p=110825": 1796646581293
+  "traxion:https://traxion.gg/?p=110825": 1796646581293,
+  "traxion:https://traxion.gg/?p=110842": 1796658682524
  },
  "seededSources": [
   "steamnews:acevo",
@@ -260,23 +261,15 @@
    "kind": "advance",
    "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update",
    "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
+   "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/"
   }
  ],
  "recent": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "5 Things You Need to Know About Free Roam in Assetto Corsa EVO",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999253",
-   "sentAt": 1796051919090
-  },
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Škoda Motorsport’s official rally sim competition moves to Assetto Corsa Rally",
-   "url": "https://traxion.gg/skoda-motorsports-official-rally-sim-competition-moves-to-assetto-corsa-rally/",
-   "sentAt": 1796051919090
-  },
   {
    "game": "iRacing",
    "kind": "official",
@@ -374,6 +367,13 @@
    "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update",
    "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update/",
    "sentAt": 1796646581293
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
+   "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/",
+   "sentAt": 1796658682524
   }
  ],
  "lastDigest": "2026-12-07",
