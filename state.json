@@ -178,7 +178,8 @@
   "steam:1851095567573159": 1796313241735,
   "dlc:lmu:4694210": 1796313241735,
   "traxion:https://traxion.gg/?p=110678": 1796320058337,
-  "traxion:https://traxion.gg/?p=110757": 1796402737839
+  "traxion:https://traxion.gg/?p=110757": 1796402737839,
+  "traxion:https://traxion.gg/?p=110825": 1796646581293
  },
  "seededSources": [
   "steamnews:acevo",
@@ -253,7 +254,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update",
+   "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update/"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -366,6 +374,13 @@
    "title": "Ferrari Purosangue set to make Assetto Corsa EVO debut",
    "url": "https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut/",
    "sentAt": 1796402737839
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update",
+   "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update/",
+   "sentAt": 1796646581293
   }
  ],
  "lastDigest": "2026-12-07",
