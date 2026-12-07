@@ -182,7 +182,10 @@
   "traxion:https://traxion.gg/?p=110825": 1796646581293,
   "traxion:https://traxion.gg/?p=110842": 1796658682524,
   "yt-lmu:yt:video:5ORaKbdIZi8": 1796662035305,
-  "iracing-web:https://www.iracing.com/?p=293351": 1796662035305
+  "iracing-web:https://www.iracing.com/?p=293351": 1796662035305,
+  "iracing-web:https://www.iracing.com/?p=293384": 1796669378579,
+  "traxion:https://traxion.gg/?p=110856": 1796669378579,
+  "traxion:https://traxion.gg/?p=110879": 1796669378579
  },
  "seededSources": [
   "steamnews:acevo",
@@ -281,16 +284,27 @@
    "kind": "official",
    "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 4 at Eldora Speedway",
    "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-4-at-eldora-speedway/"
-  }
- ],
- "recent": [
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "iRacing Development Update: November 2026",
-   "url": "https://www.iracing.com/iracing-development-update-november-2026/",
-   "sentAt": 1796062895243
+   "title": "iRacing 2026 Season 4 Week 13 Schedule Released",
+   "url": "https://www.iracing.com/iracing-2026-season-4-week-13-schedule-released/"
   },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised",
+   "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
+   "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/"
+  }
+ ],
+ "recent": [
   {
    "game": "iRacing",
    "kind": "advance",
@@ -395,6 +409,27 @@
    "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 4 at Eldora Speedway",
    "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-4-at-eldora-speedway/",
    "sentAt": 1796662035305
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing 2026 Season 4 Week 13 Schedule Released",
+   "url": "https://www.iracing.com/iracing-2026-season-4-week-13-schedule-released/",
+   "sentAt": 1796669378579
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised",
+   "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/",
+   "sentAt": 1796669378579
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
+   "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/",
+   "sentAt": 1796669378579
   }
  ],
  "lastDigest": "2026-12-07",
