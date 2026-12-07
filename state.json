@@ -185,7 +185,8 @@
   "iracing-web:https://www.iracing.com/?p=293351": 1796662035305,
   "iracing-web:https://www.iracing.com/?p=293384": 1796669378579,
   "traxion:https://traxion.gg/?p=110856": 1796669378579,
-  "traxion:https://traxion.gg/?p=110879": 1796669378579
+  "traxion:https://traxion.gg/?p=110879": 1796669378579,
+  "iracing-web:https://www.iracing.com/?p=293355": 1796682441998
  },
  "seededSources": [
   "steamnews:acevo",
@@ -302,16 +303,15 @@
    "kind": "advance",
    "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
    "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/"
-  }
- ],
- "recent": [
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "This Week in iRacing | December 1st to December 7th, 2026",
-   "url": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/",
-   "sentAt": 1796076354928
-  },
+   "title": "This Week in iRacing | December 8th to December 14th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/"
+  }
+ ],
+ "recent": [
   {
    "game": "iRacing",
    "kind": "official",
@@ -416,6 +416,13 @@
    "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
    "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/",
    "sentAt": 1796669378579
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "This Week in iRacing | December 8th to December 14th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/",
+   "sentAt": 1796682441998
   }
  ],
  "lastDigest": "2026-12-07",
