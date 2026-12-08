@@ -186,7 +186,9 @@
   "iracing-web:https://www.iracing.com/?p=293384": 1796669378579,
   "traxion:https://traxion.gg/?p=110856": 1796669378579,
   "traxion:https://traxion.gg/?p=110879": 1796669378579,
-  "iracing-web:https://www.iracing.com/?p=293355": 1796682441998
+  "iracing-web:https://www.iracing.com/?p=293355": 1796682441998,
+  "steam:1851095567591387": 1796741495581,
+  "yt-lmu:yt:video:hwjAeY6sI9c": 1796741495581
  },
  "seededSources": [
   "steamnews:acevo",
@@ -261,7 +263,20 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Update V1.5 - release notes - 8th December",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591387"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
+   "url": "https://www.youtube.com/shorts/hwjAeY6sI9c"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -374,6 +389,20 @@
    "title": "This Week in iRacing | December 8th to December 14th, 2026",
    "url": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/",
    "sentAt": 1796682441998
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "Update V1.5 - release notes - 8th December",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591387",
+   "sentAt": 1796741495581
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
+   "url": "https://www.youtube.com/shorts/hwjAeY6sI9c",
+   "sentAt": 1796741495581
   }
  ],
  "lastDigest": "2026-12-08",
