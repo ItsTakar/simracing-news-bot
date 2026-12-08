@@ -190,7 +190,8 @@
   "steam:1851095567591387": 1796741495581,
   "yt-lmu:yt:video:hwjAeY6sI9c": 1796741495581,
   "traxion:https://traxion.gg/?p=110908": 1796748804399,
-  "iracing-web:https://www.iracing.com/?p=293495": 1796748804399
+  "iracing-web:https://www.iracing.com/?p=293495": 1796748804399,
+  "iracing-web:https://www.iracing.com/?p=293419": 1796751871209
  },
  "seededSources": [
   "steamnews:acevo",
@@ -289,6 +290,12 @@
    "kind": "official",
    "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
    "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
+   "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/"
   }
  ],
  "recent": [
@@ -424,6 +431,13 @@
    "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
    "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/",
    "sentAt": 1796748804399
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
+   "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/",
+   "sentAt": 1796751871209
   }
  ],
  "lastDigest": "2026-12-08",
