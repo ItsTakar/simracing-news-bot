@@ -188,7 +188,9 @@
   "traxion:https://traxion.gg/?p=110879": 1796669378579,
   "iracing-web:https://www.iracing.com/?p=293355": 1796682441998,
   "steam:1851095567591387": 1796741495581,
-  "yt-lmu:yt:video:hwjAeY6sI9c": 1796741495581
+  "yt-lmu:yt:video:hwjAeY6sI9c": 1796741495581,
+  "traxion:https://traxion.gg/?p=110908": 1796748804399,
+  "iracing-web:https://www.iracing.com/?p=293495": 1796748804399
  },
  "seededSources": [
   "steamnews:acevo",
@@ -275,16 +277,21 @@
    "kind": "official",
    "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
    "url": "https://www.youtube.com/shorts/hwjAeY6sI9c"
-  }
- ],
- "recent": [
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list",
+   "url": "https://traxion.gg/mercedes-amg-gt-63-completes-assetto-corsa-evos-free-roam-update-car-list/"
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-   "sentAt": 1796143196421
-  },
+   "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
+   "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/"
+  }
+ ],
+ "recent": [
   {
    "game": "iRacing",
    "kind": "official",
@@ -403,6 +410,20 @@
    "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
    "url": "https://www.youtube.com/shorts/hwjAeY6sI9c",
    "sentAt": 1796741495581
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list",
+   "url": "https://traxion.gg/mercedes-amg-gt-63-completes-assetto-corsa-evos-free-roam-update-car-list/",
+   "sentAt": 1796748804399
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
+   "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/",
+   "sentAt": 1796748804399
   }
  ],
  "lastDigest": "2026-12-08",
