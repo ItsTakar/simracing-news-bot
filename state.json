@@ -191,7 +191,9 @@
   "yt-lmu:yt:video:hwjAeY6sI9c": 1796741495581,
   "traxion:https://traxion.gg/?p=110908": 1796748804399,
   "iracing-web:https://www.iracing.com/?p=293495": 1796748804399,
-  "iracing-web:https://www.iracing.com/?p=293419": 1796751871209
+  "iracing-web:https://www.iracing.com/?p=293419": 1796751871209,
+  "iracing-web:https://www.iracing.com/?p=293422": 1796758986595,
+  "steam:1851095567592708": 1796758986595
  },
  "seededSources": [
   "steamnews:acevo",
@@ -296,6 +298,18 @@
    "kind": "official",
    "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
    "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing 2027 Season 1 is HERE!",
+   "url": "https://www.iracing.com/iracing-2027-season-1-is-here/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2027 Season 1 Initial Release",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708"
   }
  ],
  "recent": [
@@ -438,6 +452,20 @@
    "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
    "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/",
    "sentAt": 1796751871209
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing 2027 Season 1 is HERE!",
+   "url": "https://www.iracing.com/iracing-2027-season-1-is-here/",
+   "sentAt": 1796758986595
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2027 Season 1 Initial Release",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708",
+   "sentAt": 1796758986595
   }
  ],
  "lastDigest": "2026-12-08",
