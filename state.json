@@ -193,7 +193,8 @@
   "iracing-web:https://www.iracing.com/?p=293495": 1796748804399,
   "iracing-web:https://www.iracing.com/?p=293419": 1796751871209,
   "iracing-web:https://www.iracing.com/?p=293422": 1796758986595,
-  "steam:1851095567592708": 1796758986595
+  "steam:1851095567592708": 1796758986595,
+  "iracing-web:https://www.iracing.com/?p=293536": 1796765386000
  },
  "seededSources": [
   "steamnews:acevo",
@@ -310,6 +311,12 @@
    "kind": "official",
    "title": "2027 Season 1 Initial Release",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "Welcome to iRacing Career Mode!",
+   "url": "https://www.iracing.com/welcome-to-iracing-career-mode/"
   }
  ],
  "recent": [
@@ -466,6 +473,13 @@
    "title": "2027 Season 1 Initial Release",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708",
    "sentAt": 1796758986595
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "Welcome to iRacing Career Mode!",
+   "url": "https://www.iracing.com/welcome-to-iracing-career-mode/",
+   "sentAt": 1796765386000
   }
  ],
  "lastDigest": "2026-12-08",
