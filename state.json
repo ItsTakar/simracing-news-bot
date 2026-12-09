@@ -198,7 +198,8 @@
   "traxion:https://traxion.gg/?p=110916": 1796814601382,
   "steam:1851729137109741": 1796814601382,
   "traxion:https://traxion.gg/?p=110932": 1796814601382,
-  "traxion:https://traxion.gg/?p=110948": 1796820198694
+  "traxion:https://traxion.gg/?p=110948": 1796820198694,
+  "traxion:https://traxion.gg/?p=110965": 1796826654276
  },
  "seededSources": [
   "steamnews:acevo",
@@ -297,6 +298,12 @@
    "kind": "advance",
    "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
    "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
+   "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/"
   }
  ],
  "recent": [
@@ -488,6 +495,13 @@
    "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
    "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/",
    "sentAt": 1796820198694
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
+   "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/",
+   "sentAt": 1796826654276
   }
  ],
  "lastDigest": "2026-12-09",
