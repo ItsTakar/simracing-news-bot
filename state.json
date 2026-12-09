@@ -199,7 +199,10 @@
   "steam:1851729137109741": 1796814601382,
   "traxion:https://traxion.gg/?p=110932": 1796814601382,
   "traxion:https://traxion.gg/?p=110948": 1796820198694,
-  "traxion:https://traxion.gg/?p=110965": 1796826654276
+  "traxion:https://traxion.gg/?p=110965": 1796826654276,
+  "traxion:https://production.traxion.gg/?p=84353": 1796832997826,
+  "traxion:https://traxion.gg/?p=110954": 1796832997826,
+  "traxion:https://traxion.gg/?p=110974": 1796832997826
  },
  "seededSources": [
   "steamnews:acevo",
@@ -304,6 +307,24 @@
    "kind": "advance",
    "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
    "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Assetto Corsa EVO complete car list (updated)",
+   "url": "https://traxion.gg/assetto-corsa-evo-complete-car-list/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Gameplay footage of cancelled IndyCar game surfaces",
+   "url": "https://traxion.gg/gameplay-footage-of-cancelled-indycar-game-surfaces/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks",
+   "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks/"
   }
  ],
  "recent": [
@@ -502,6 +523,27 @@
    "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
    "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/",
    "sentAt": 1796826654276
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Assetto Corsa EVO complete car list (updated)",
+   "url": "https://traxion.gg/assetto-corsa-evo-complete-car-list/",
+   "sentAt": 1796832997826
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Gameplay footage of cancelled IndyCar game surfaces",
+   "url": "https://traxion.gg/gameplay-footage-of-cancelled-indycar-game-surfaces/",
+   "sentAt": 1796832997826
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks",
+   "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks/",
+   "sentAt": 1796832997826
   }
  ],
  "lastDigest": "2026-12-09",
