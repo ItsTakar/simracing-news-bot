@@ -202,7 +202,8 @@
   "traxion:https://traxion.gg/?p=110965": 1796826654276,
   "traxion:https://production.traxion.gg/?p=84353": 1796832997826,
   "traxion:https://traxion.gg/?p=110954": 1796832997826,
-  "traxion:https://traxion.gg/?p=110974": 1796832997826
+  "traxion:https://traxion.gg/?p=110974": 1796832997826,
+  "iracing-web:https://www.iracing.com/?p=293567": 1796857355394
  },
  "seededSources": [
   "steamnews:acevo",
@@ -325,6 +326,12 @@
    "kind": "advance",
    "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks",
    "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/"
   }
  ],
  "recent": [
@@ -544,6 +551,13 @@
    "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks",
    "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks/",
    "sentAt": 1796832997826
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/",
+   "sentAt": 1796857355394
   }
  ],
  "lastDigest": "2026-12-09",
