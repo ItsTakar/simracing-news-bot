@@ -197,7 +197,8 @@
   "iracing-web:https://www.iracing.com/?p=293536": 1796765386000,
   "traxion:https://traxion.gg/?p=110916": 1796814601382,
   "steam:1851729137109741": 1796814601382,
-  "traxion:https://traxion.gg/?p=110932": 1796814601382
+  "traxion:https://traxion.gg/?p=110932": 1796814601382,
+  "traxion:https://traxion.gg/?p=110948": 1796820198694
  },
  "seededSources": [
   "steamnews:acevo",
@@ -290,6 +291,12 @@
    "kind": "advance",
    "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
    "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
+   "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/"
   }
  ],
  "recent": [
@@ -474,6 +481,13 @@
    "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
    "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/",
    "sentAt": 1796814601382
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
+   "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/",
+   "sentAt": 1796820198694
   }
  ],
  "lastDigest": "2026-12-09",
