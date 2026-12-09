@@ -194,7 +194,10 @@
   "iracing-web:https://www.iracing.com/?p=293419": 1796751871209,
   "iracing-web:https://www.iracing.com/?p=293422": 1796758986595,
   "steam:1851095567592708": 1796758986595,
-  "iracing-web:https://www.iracing.com/?p=293536": 1796765386000
+  "iracing-web:https://www.iracing.com/?p=293536": 1796765386000,
+  "traxion:https://traxion.gg/?p=110916": 1796814601382,
+  "steam:1851729137109741": 1796814601382,
+  "traxion:https://traxion.gg/?p=110932": 1796814601382
  },
  "seededSources": [
   "steamnews:acevo",
@@ -269,7 +272,26 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here",
+   "url": "https://traxion.gg/assetto-corsa-evo-v0-10-patch-notes-free-roam-is-finally-here/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "UPDATE 0.10 is OUT NOW - First Iteration of Free Roam!",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109741"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
+   "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -431,6 +453,27 @@
    "title": "Welcome to iRacing Career Mode!",
    "url": "https://www.iracing.com/welcome-to-iracing-career-mode/",
    "sentAt": 1796765386000
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here",
+   "url": "https://traxion.gg/assetto-corsa-evo-v0-10-patch-notes-free-roam-is-finally-here/",
+   "sentAt": 1796814601382
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "UPDATE 0.10 is OUT NOW - First Iteration of Free Roam!",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109741",
+   "sentAt": 1796814601382
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
+   "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/",
+   "sentAt": 1796814601382
   }
  ],
  "lastDigest": "2026-12-09",
