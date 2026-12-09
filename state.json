@@ -269,56 +269,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "Update V1.5 - release notes - 8th December",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591387"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
-   "url": "https://www.youtube.com/shorts/hwjAeY6sI9c"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list",
-   "url": "https://traxion.gg/mercedes-amg-gt-63-completes-assetto-corsa-evos-free-roam-update-car-list/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
-   "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing 2027 Season 1 is HERE!",
-   "url": "https://www.iracing.com/iracing-2027-season-1-is-here/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "2027 Season 1 Initial Release",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Welcome to iRacing Career Mode!",
-   "url": "https://www.iracing.com/welcome-to-iracing-career-mode/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "iRacing",
@@ -482,7 +433,7 @@
    "sentAt": 1796765386000
   }
  ],
- "lastDigest": "2026-12-08",
+ "lastDigest": "2026-12-09",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
