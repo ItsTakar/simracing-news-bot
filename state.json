@@ -278,62 +278,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here",
-   "url": "https://traxion.gg/assetto-corsa-evo-v0-10-patch-notes-free-roam-is-finally-here/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "UPDATE 0.10 is OUT NOW - First Iteration of Free Roam!",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109741"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
-   "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
-   "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
-   "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Assetto Corsa EVO complete car list (updated)",
-   "url": "https://traxion.gg/assetto-corsa-evo-complete-car-list/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "Gameplay footage of cancelled IndyCar game surfaces",
-   "url": "https://traxion.gg/gameplay-footage-of-cancelled-indycar-game-surfaces/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks",
-   "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
-   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Le Mans Ultimate",
@@ -553,7 +498,7 @@
    "sentAt": 1796857355394
   }
  ],
- "lastDigest": "2026-12-09",
+ "lastDigest": "2026-12-10",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
