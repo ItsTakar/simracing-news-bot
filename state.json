@@ -203,7 +203,8 @@
   "traxion:https://production.traxion.gg/?p=84353": 1796832997826,
   "traxion:https://traxion.gg/?p=110954": 1796832997826,
   "traxion:https://traxion.gg/?p=110974": 1796832997826,
-  "iracing-web:https://www.iracing.com/?p=293567": 1796857355394
+  "iracing-web:https://www.iracing.com/?p=293567": 1796857355394,
+  "iracing-web:https://www.iracing.com/?p=293641": 1796928949359
  },
  "seededSources": [
   "steamnews:acevo",
@@ -278,15 +279,15 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
- "recent": [
+ "today": [
   {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
-   "url": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/",
-   "sentAt": 1796320058337
-  },
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // NASCAR Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-nascar-ladder/"
+  }
+ ],
+ "recent": [
   {
    "game": "Assetto Corsa EVO",
    "kind": "advance",
@@ -468,6 +469,13 @@
    "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
    "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/",
    "sentAt": 1796857355394
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // NASCAR Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-nascar-ladder/",
+   "sentAt": 1796928949359
   }
  ],
  "lastDigest": "2026-12-10",
