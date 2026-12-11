@@ -279,14 +279,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // NASCAR Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-nascar-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Assetto Corsa EVO",
@@ -478,7 +471,7 @@
    "sentAt": 1796928949359
   }
  ],
- "lastDigest": "2026-12-10",
+ "lastDigest": "2026-12-11",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
