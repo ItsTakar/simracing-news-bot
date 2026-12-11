@@ -204,7 +204,8 @@
   "traxion:https://traxion.gg/?p=110954": 1796832997826,
   "traxion:https://traxion.gg/?p=110974": 1796832997826,
   "iracing-web:https://www.iracing.com/?p=293567": 1796857355394,
-  "iracing-web:https://www.iracing.com/?p=293641": 1796928949359
+  "iracing-web:https://www.iracing.com/?p=293641": 1796928949359,
+  "yt-lmu:yt:video:viAVUx1mxj4": 1796992525076
  },
  "seededSources": [
   "steamnews:acevo",
@@ -279,7 +280,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "GMR Esports Series - Race 1 - SPA-FRANCORCHAMPS",
+   "url": "https://www.youtube.com/watch?v=viAVUx1mxj4"
+  }
+ ],
  "recent": [
   {
    "game": "Assetto Corsa EVO",
@@ -469,6 +477,13 @@
    "title": "iRacing Career Mode // NASCAR Ladder",
    "url": "https://www.iracing.com/iracing-career-mode-nascar-ladder/",
    "sentAt": 1796928949359
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "GMR Esports Series - Race 1 - SPA-FRANCORCHAMPS",
+   "url": "https://www.youtube.com/watch?v=viAVUx1mxj4",
+   "sentAt": 1796992525076
   }
  ],
  "lastDigest": "2026-12-11",
