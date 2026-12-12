@@ -207,7 +207,8 @@
   "iracing-web:https://www.iracing.com/?p=293641": 1796928949359,
   "yt-lmu:yt:video:viAVUx1mxj4": 1796992525076,
   "steam:1851729137119542": 1796999124725,
-  "yt-lmu:yt:video:qk72h7TM-Oo": 1797004511487
+  "yt-lmu:yt:video:qk72h7TM-Oo": 1797004511487,
+  "yt-lmu:yt:video:BMT0T8xoMYw": 1797079569986
  },
  "seededSources": [
   "steamnews:acevo",
@@ -282,7 +283,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "GMR Esports Series - Race 2 - INTERLAGOS",
+   "url": "https://www.youtube.com/watch?v=BMT0T8xoMYw"
+  }
+ ],
  "recent": [
   {
    "game": "Assetto Corsa EVO",
@@ -486,6 +494,13 @@
    "title": "GMR Esports Series - Race 2 - INTERLAGOS",
    "url": "https://www.youtube.com/watch?v=qk72h7TM-Oo",
    "sentAt": 1797004511487
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "GMR Esports Series - Race 2 - INTERLAGOS",
+   "url": "https://www.youtube.com/watch?v=BMT0T8xoMYw",
+   "sentAt": 1797079569986
   }
  ],
  "lastDigest": "2026-12-12",
