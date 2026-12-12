@@ -282,26 +282,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "GMR Esports Series - Race 1 - SPA-FRANCORCHAMPS",
-   "url": "https://www.youtube.com/watch?v=viAVUx1mxj4"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "Update 0.10.1 is OUT NOW",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119542"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "GMR Esports Series - Race 2 - INTERLAGOS",
-   "url": "https://www.youtube.com/watch?v=qk72h7TM-Oo"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Assetto Corsa EVO",
@@ -507,7 +488,7 @@
    "sentAt": 1797004511487
   }
  ],
- "lastDigest": "2026-12-11",
+ "lastDigest": "2026-12-12",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
