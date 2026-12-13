@@ -284,20 +284,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "GMR Esports Series - Race 2 - INTERLAGOS",
-   "url": "https://www.youtube.com/watch?v=BMT0T8xoMYw"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // INDYCAR Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-indycar-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Assetto Corsa EVO",
@@ -517,7 +504,7 @@
    "sentAt": 1797099619479
   }
  ],
- "lastDigest": "2026-12-12",
+ "lastDigest": "2026-12-13",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
