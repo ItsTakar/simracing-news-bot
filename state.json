@@ -209,7 +209,10 @@
   "steam:1851729137119542": 1796999124725,
   "yt-lmu:yt:video:qk72h7TM-Oo": 1797004511487,
   "yt-lmu:yt:video:BMT0T8xoMYw": 1797079569986,
-  "iracing-web:https://www.iracing.com/?p=293645": 1797099619479
+  "iracing-web:https://www.iracing.com/?p=293645": 1797099619479,
+  "iracing-web:https://www.iracing.com/?p=293669": 1797321531261,
+  "iracing-web:https://www.iracing.com/?p=293666": 1797321531261,
+  "iracing-web:https://www.iracing.com/?p=293664": 1797321531261
  },
  "seededSources": [
   "steamnews:acevo",
@@ -286,62 +289,6 @@
  },
  "today": [],
  "recent": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update",
-   "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update/",
-   "sentAt": 1796646581293
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
-   "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/",
-   "sentAt": 1796658682524
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "Le Mans Ultimate - 2026 Christmas Present! 🎄🎁",
-   "url": "https://www.youtube.com/watch?v=5ORaKbdIZi8",
-   "sentAt": 1796662035305
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 4 at Eldora Speedway",
-   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-4-at-eldora-speedway/",
-   "sentAt": 1796662035305
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing 2026 Season 4 Week 13 Schedule Released",
-   "url": "https://www.iracing.com/iracing-2026-season-4-week-13-schedule-released/",
-   "sentAt": 1796669378579
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised",
-   "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/",
-   "sentAt": 1796669378579
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
-   "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/",
-   "sentAt": 1796669378579
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "This Week in iRacing | December 8th to December 14th, 2026",
-   "url": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/",
-   "sentAt": 1796682441998
-  },
   {
    "game": "Le Mans Ultimate",
    "kind": "official",
@@ -502,9 +449,30 @@
    "title": "iRacing Career Mode // INDYCAR Ladder",
    "url": "https://www.iracing.com/iracing-career-mode-indycar-ladder/",
    "sentAt": 1797099619479
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "THIS WEEK: 2026 iRacing Chili Bowl Nationals Presented by SimpleTire | Special Event",
+   "url": "https://www.iracing.com/this-week-2026-iracing-chili-bowl-nationals-presented-by-simpletire-special-event/",
+   "sentAt": 1797321531261
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 5 at Knoxville Raceway",
+   "url": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-5-at-knoxville-raceway/",
+   "sentAt": 1797321531261
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "This Week in iRacing | December 15th to December 21st, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-15th-to-december-21st-2026/",
+   "sentAt": 1797321531261
   }
  ],
- "lastDigest": "2026-12-14",
+ "lastDigest": "2026-12-15",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
