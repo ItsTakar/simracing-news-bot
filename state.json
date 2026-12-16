@@ -212,7 +212,11 @@
   "iracing-web:https://www.iracing.com/?p=293645": 1797099619479,
   "iracing-web:https://www.iracing.com/?p=293669": 1797321531261,
   "iracing-web:https://www.iracing.com/?p=293666": 1797321531261,
-  "iracing-web:https://www.iracing.com/?p=293664": 1797321531261
+  "iracing-web:https://www.iracing.com/?p=293664": 1797321531261,
+  "steam:1851729137133878": 1797391579378,
+  "iracing-web:https://www.iracing.com/?p=293705": 1797391579378,
+  "traxion:https://traxion.gg/?p=111270": 1797391579378,
+  "iracing-web:https://www.iracing.com/?p=293647": 1797391579378
  },
  "seededSources": [
   "steamnews:acevo",
@@ -289,62 +293,6 @@
  },
  "today": [],
  "recent": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "Update V1.5 - release notes - 8th December",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591387",
-   "sentAt": 1796741495581
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "NASCAR to Le Mans, the Garage 56 NASCAR arrives in #lemansultimate !",
-   "url": "https://www.youtube.com/shorts/hwjAeY6sI9c",
-   "sentAt": 1796741495581
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list",
-   "url": "https://traxion.gg/mercedes-amg-gt-63-completes-assetto-corsa-evos-free-roam-update-car-list/",
-   "sentAt": 1796748804399
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-   "sentAt": 1796748804399
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Adds Multiple Cars, Dozens of Track Configurations to AI and Single-Player Modes for 2027 Season 1",
-   "url": "https://www.iracing.com/iracing-adds-multiple-cars-dozens-of-track-configurations-to-ai-and-single-player-modes-for-2027-season-1/",
-   "sentAt": 1796751871209
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing 2027 Season 1 is HERE!",
-   "url": "https://www.iracing.com/iracing-2027-season-1-is-here/",
-   "sentAt": 1796758986595
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "2027 Season 1 Initial Release",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592708",
-   "sentAt": 1796758986595
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Welcome to iRacing Career Mode!",
-   "url": "https://www.iracing.com/welcome-to-iracing-career-mode/",
-   "sentAt": 1796765386000
-  },
   {
    "game": "Assetto Corsa EVO",
    "kind": "advance",
@@ -470,9 +418,37 @@
    "title": "This Week in iRacing | December 15th to December 21st, 2026",
    "url": "https://www.iracing.com/this-week-in-iracing-december-15th-to-december-21st-2026/",
    "sentAt": 1797321531261
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "official",
+   "title": "v1.5.0.2 - Update 5 Hotfix 2 Change Notes",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133878",
+   "sentAt": 1797391579378
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "Aiden Forster earns second career title at Knoxville | 2026 World of Outlaws Pro Series Sprint Car Championship",
+   "url": "https://www.iracing.com/aiden-forster-earns-second-career-title-at-knoxville-2026-world-of-outlaws-pro-series-sprint-car-championship/",
+   "sentAt": 1797391579378
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "iRacing Arcade update adds Mosport and public lobbies",
+   "url": "https://traxion.gg/iracing-arcade-update-adds-mosport-and-public-lobbies/",
+   "sentAt": 1797391579378
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Formula Car Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-formula-car-ladder/",
+   "sentAt": 1797391579378
   }
  ],
- "lastDigest": "2026-12-15",
+ "lastDigest": "2026-12-16",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
