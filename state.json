@@ -216,7 +216,8 @@
   "steam:1851729137133878": 1797391579378,
   "iracing-web:https://www.iracing.com/?p=293705": 1797391579378,
   "traxion:https://traxion.gg/?p=111270": 1797391579378,
-  "iracing-web:https://www.iracing.com/?p=293647": 1797391579378
+  "iracing-web:https://www.iracing.com/?p=293647": 1797391579378,
+  "traxion:https://traxion.gg/?p=111275": 1797432066658
  },
  "seededSources": [
   "steamnews:acevo",
@@ -291,43 +292,15 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "AC EVO’s free roam one week on and AMS2 is back – Traxion Control Podcast",
+   "url": "https://traxion.gg/ac-evos-free-roam-one-week-on-and-ams2-is-back-traxion-control-podcast/"
+  }
+ ],
  "recent": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here",
-   "url": "https://traxion.gg/assetto-corsa-evo-v0-10-patch-notes-free-roam-is-finally-here/",
-   "sentAt": 1796814601382
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "UPDATE 0.10 is OUT NOW - First Iteration of Free Roam!",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109741",
-   "sentAt": 1796814601382
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
-   "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/",
-   "sentAt": 1796814601382
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "A Wild Week for Sim Racing – Traxion Control Podcast",
-   "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast/",
-   "sentAt": 1796820198694
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Honda Civic Type R FL5 in Assetto Corsa EVO",
-   "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo/",
-   "sentAt": 1796826654276
-  },
   {
    "game": "Assetto Corsa EVO",
    "kind": "advance",
@@ -446,6 +419,13 @@
    "title": "iRacing Career Mode // Formula Car Ladder",
    "url": "https://www.iracing.com/iracing-career-mode-formula-car-ladder/",
    "sentAt": 1797391579378
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "AC EVO’s free roam one week on and AMS2 is back – Traxion Control Podcast",
+   "url": "https://traxion.gg/ac-evos-free-roam-one-week-on-and-ams2-is-back-traxion-control-podcast/",
+   "sentAt": 1797432066658
   }
  ],
  "lastDigest": "2026-12-16",
