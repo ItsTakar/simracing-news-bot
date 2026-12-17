@@ -295,32 +295,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "AC EVO’s free roam one week on and AMS2 is back – Traxion Control Podcast",
-   "url": "https://traxion.gg/ac-evos-free-roam-one-week-on-and-ams2-is-back-traxion-control-podcast/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "eNASCAR College iRacing Series presented by Logitech G resumes in January; Ocean’s Roar Tournament to use GT3 Ford Mustang",
-   "url": "https://www.iracing.com/enascar-college-iracing-series-presented-by-logitech-g-resumes-in-january-oceans-roar-tournament-to-use-gt3-ford-mustang/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "iRacing’s 2027 Special Event calendar sees retro event changes",
-   "url": "https://traxion.gg/iracing-2027-special-event-calendar/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Weekly Tune-in | eSports & Community Events | December 16th to December 22nd, 2026",
-   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-16th-to-december-22nd-2026/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "iRacing",
@@ -442,7 +417,7 @@
    "sentAt": 1797459634505
   }
  ],
- "lastDigest": "2026-12-16",
+ "lastDigest": "2026-12-17",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
