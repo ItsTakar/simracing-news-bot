@@ -230,7 +230,10 @@
   "traxion:https://production.traxion.gg/?p=84129": 1797521245349,
   "iracing-web:https://www.iracing.com/?p=293668": 1797521245349,
   "steam:1852363463729671": 1797521245349,
-  "steam:1852363463730086": 1797521245349
+  "steam:1852363463730086": 1797521245349,
+  "iracing-web:https://www.iracing.com/?p=293623": 1797537070713,
+  "traxion:https://traxion.gg/?p=111328": 1797537070713,
+  "iracing-web:https://www.iracing.com/?p=293650": 1797537070713
  },
  "seededSources": [
   "steamnews:acevo",
@@ -365,16 +368,27 @@
    "kind": "official",
    "title": "2027 Season 1 Patch 1 Release",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086"
-  }
- ],
- "recent": [
+  },
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "iRacing Career Mode // NASCAR Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-nascar-ladder/",
-   "sentAt": 1796928949359
+   "title": "eNASCAR Coca-Cola iRacing Series schedule, format refined for 18th season in 2027",
+   "url": "https://www.iracing.com/enascar-coca-cola-iracing-series-schedule-format-refined-for-18th-season-in-2027/"
   },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Latest Assetto Corsa EVO update addresses free-roam bugs",
+   "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Short Track Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-short-track-ladder/"
+  }
+ ],
+ "recent": [
   {
    "game": "Le Mans Ultimate",
    "kind": "official",
@@ -556,6 +570,27 @@
    "title": "2027 Season 1 Patch 1 Release",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086",
    "sentAt": 1797521245349
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "eNASCAR Coca-Cola iRacing Series schedule, format refined for 18th season in 2027",
+   "url": "https://www.iracing.com/enascar-coca-cola-iracing-series-schedule-format-refined-for-18th-season-in-2027/",
+   "sentAt": 1797537070713
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Latest Assetto Corsa EVO update addresses free-roam bugs",
+   "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs/",
+   "sentAt": 1797537070713
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Short Track Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-short-track-ladder/",
+   "sentAt": 1797537070713
   }
  ],
  "lastDigest": "2026-12-17",
