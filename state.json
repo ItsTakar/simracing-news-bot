@@ -220,7 +220,17 @@
   "traxion:https://traxion.gg/?p=111275": 1797432066658,
   "iracing-web:https://www.iracing.com/?p=293636": 1797459634505,
   "traxion:https://traxion.gg/?p=111286": 1797459634505,
-  "iracing-web:https://www.iracing.com/?p=293760": 1797459634505
+  "iracing-web:https://www.iracing.com/?p=293760": 1797459634505,
+  "traxion:https://production.traxion.gg/?p=99428": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=100001": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=50222": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=49345": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=84380": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=84126": 1797521245349,
+  "traxion:https://production.traxion.gg/?p=84129": 1797521245349,
+  "iracing-web:https://www.iracing.com/?p=293668": 1797521245349,
+  "steam:1852363463729671": 1797521245349,
+  "steam:1852363463730086": 1797521245349
  },
  "seededSources": [
   "steamnews:acevo",
@@ -295,7 +305,68 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa Rally complete car list 2026",
+   "url": "https://traxion.gg/assetto-corsa-rally-car-list/"
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa Rally stage list 2026",
+   "url": "https://traxion.gg/assetto-corsa-rally-stage-list/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Updated: Complete iRacing car list 2026",
+   "url": "https://traxion.gg/complete-iracing-car-list/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Updated: Complete iRacing track list 2026",
+   "url": "https://traxion.gg/every-track-available-to-race-on-iracing/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa EVO complete track list 2026",
+   "url": "https://traxion.gg/assetto-corsa-evo-complete-track-list/"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Updated: Le Mans Ultimate complete car list 2026",
+   "url": "https://traxion.gg/le-mans-ultimate-complete-car-list/"
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Updated: Le Mans Ultimate complete track list 2026",
+   "url": "https://traxion.gg/le-mans-ultimate-complete-track-list/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "THIS WEEK: THE Production Car Challenge at VIR | Special Event",
+   "url": "https://www.iracing.com/this-week-the-production-car-challenge-at-vir-special-event/"
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "Update 0.10.2 is OUT NOW",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729671"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2027 Season 1 Patch 1 Release",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -415,6 +486,76 @@
    "title": "iRacing Weekly Tune-in | eSports & Community Events | December 16th to December 22nd, 2026",
    "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-16th-to-december-22nd-2026/",
    "sentAt": 1797459634505
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa Rally complete car list 2026",
+   "url": "https://traxion.gg/assetto-corsa-rally-car-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa Rally stage list 2026",
+   "url": "https://traxion.gg/assetto-corsa-rally-stage-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Updated: Complete iRacing car list 2026",
+   "url": "https://traxion.gg/complete-iracing-car-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "iRacing",
+   "kind": "advance",
+   "title": "Updated: Complete iRacing track list 2026",
+   "url": "https://traxion.gg/every-track-available-to-race-on-iracing/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "advance",
+   "title": "Updated: Assetto Corsa EVO complete track list 2026",
+   "url": "https://traxion.gg/assetto-corsa-evo-complete-track-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Updated: Le Mans Ultimate complete car list 2026",
+   "url": "https://traxion.gg/le-mans-ultimate-complete-car-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "Le Mans Ultimate",
+   "kind": "advance",
+   "title": "Updated: Le Mans Ultimate complete track list 2026",
+   "url": "https://traxion.gg/le-mans-ultimate-complete-track-list/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "THIS WEEK: THE Production Car Challenge at VIR | Special Event",
+   "url": "https://www.iracing.com/this-week-the-production-car-challenge-at-vir-special-event/",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "Update 0.10.2 is OUT NOW",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729671",
+   "sentAt": 1797521245349
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "2027 Season 1 Patch 1 Release",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086",
+   "sentAt": 1797521245349
   }
  ],
  "lastDigest": "2026-12-17",
