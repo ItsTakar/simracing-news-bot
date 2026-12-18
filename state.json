@@ -308,86 +308,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa Rally complete car list 2026",
-   "url": "https://traxion.gg/assetto-corsa-rally-car-list/"
-  },
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa Rally stage list 2026",
-   "url": "https://traxion.gg/assetto-corsa-rally-stage-list/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "Updated: Complete iRacing car list 2026",
-   "url": "https://traxion.gg/complete-iracing-car-list/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "Updated: Complete iRacing track list 2026",
-   "url": "https://traxion.gg/every-track-available-to-race-on-iracing/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa EVO complete track list 2026",
-   "url": "https://traxion.gg/assetto-corsa-evo-complete-track-list/"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Updated: Le Mans Ultimate complete car list 2026",
-   "url": "https://traxion.gg/le-mans-ultimate-complete-car-list/"
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Updated: Le Mans Ultimate complete track list 2026",
-   "url": "https://traxion.gg/le-mans-ultimate-complete-track-list/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "THIS WEEK: THE Production Car Challenge at VIR | Special Event",
-   "url": "https://www.iracing.com/this-week-the-production-car-challenge-at-vir-special-event/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "Update 0.10.2 is OUT NOW",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729671"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "2027 Season 1 Patch 1 Release",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "eNASCAR Coca-Cola iRacing Series schedule, format refined for 18th season in 2027",
-   "url": "https://www.iracing.com/enascar-coca-cola-iracing-series-schedule-format-refined-for-18th-season-in-2027/"
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Latest Assetto Corsa EVO update addresses free-roam bugs",
-   "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs/"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Short Track Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-short-track-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "Le Mans Ultimate",
@@ -593,7 +514,7 @@
    "sentAt": 1797537070713
   }
  ],
- "lastDigest": "2026-12-17",
+ "lastDigest": "2026-12-18",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
