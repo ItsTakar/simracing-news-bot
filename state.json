@@ -311,14 +311,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Touring Car Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-touring-car-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "iRacing",
@@ -496,7 +489,7 @@
    "sentAt": 1797712204163
   }
  ],
- "lastDigest": "2026-12-19",
+ "lastDigest": "2026-12-20",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
