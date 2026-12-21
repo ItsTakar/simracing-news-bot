@@ -236,7 +236,9 @@
   "iracing-web:https://www.iracing.com/?p=293650": 1797537070713,
   "yt-lmu:yt:video:KDiNGxq0WJg": 1797605930530,
   "yt-lmu:yt:video:EIsrzePdrw0": 1797605930530,
-  "iracing-web:https://www.iracing.com/?p=293652": 1797712204163
+  "iracing-web:https://www.iracing.com/?p=293652": 1797712204163,
+  "iracing-web:https://www.iracing.com/?p=293654": 1797893918708,
+  "iracing-web:https://www.iracing.com/?p=293811": 1797893918708
  },
  "seededSources": [
   "steamnews:acevo",
@@ -311,7 +313,20 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "World of Outlaws iRacing Pro Series Late Model Championship starts January 4th",
+   "url": "https://www.iracing.com/world-of-outlaws-iracing-pro-series-late-model-championship-starts-january-4th/"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "This Week in iRacing | December 22nd to December 28th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -487,6 +502,20 @@
    "title": "iRacing Career Mode // Touring Car Ladder",
    "url": "https://www.iracing.com/iracing-career-mode-touring-car-ladder/",
    "sentAt": 1797712204163
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "World of Outlaws iRacing Pro Series Late Model Championship starts January 4th",
+   "url": "https://www.iracing.com/world-of-outlaws-iracing-pro-series-late-model-championship-starts-january-4th/",
+   "sentAt": 1797893918708
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "This Week in iRacing | December 22nd to December 28th, 2026",
+   "url": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/",
+   "sentAt": 1797893918708
   }
  ],
  "lastDigest": "2026-12-21",
