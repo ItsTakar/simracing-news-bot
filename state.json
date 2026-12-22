@@ -238,7 +238,8 @@
   "yt-lmu:yt:video:EIsrzePdrw0": 1797605930530,
   "iracing-web:https://www.iracing.com/?p=293652": 1797712204163,
   "iracing-web:https://www.iracing.com/?p=293654": 1797893918708,
-  "iracing-web:https://www.iracing.com/?p=293811": 1797893918708
+  "iracing-web:https://www.iracing.com/?p=293811": 1797893918708,
+  "iracing-web:https://www.iracing.com/?p=293870": 1797978487822
  },
  "seededSources": [
   "steamnews:acevo",
@@ -313,7 +314,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Prototype Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-prototype-ladder/"
+  }
+ ],
  "recent": [
   {
    "game": "Le Mans Ultimate",
@@ -482,6 +490,13 @@
    "title": "This Week in iRacing | December 22nd to December 28th, 2026",
    "url": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/",
    "sentAt": 1797893918708
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Prototype Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-prototype-ladder/",
+   "sentAt": 1797978487822
   }
  ],
  "lastDigest": "2026-12-22",
