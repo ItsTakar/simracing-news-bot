@@ -314,43 +314,8 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Prototype Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-prototype-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "official",
-   "title": "v1.5.0.2 - Update 5 Hotfix 2 Change Notes",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133878",
-   "sentAt": 1797391579378
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "Aiden Forster earns second career title at Knoxville | 2026 World of Outlaws Pro Series Sprint Car Championship",
-   "url": "https://www.iracing.com/aiden-forster-earns-second-career-title-at-knoxville-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-   "sentAt": 1797391579378
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "iRacing Arcade update adds Mosport and public lobbies",
-   "url": "https://traxion.gg/iracing-arcade-update-adds-mosport-and-public-lobbies/",
-   "sentAt": 1797391579378
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Formula Car Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-formula-car-ladder/",
-   "sentAt": 1797391579378
-  },
   {
    "game": "Assetto Corsa EVO",
    "kind": "advance",
@@ -499,7 +464,7 @@
    "sentAt": 1797978487822
   }
  ],
- "lastDigest": "2026-12-22",
+ "lastDigest": "2026-12-23",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
