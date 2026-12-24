@@ -240,7 +240,9 @@
   "iracing-web:https://www.iracing.com/?p=293654": 1797893918708,
   "iracing-web:https://www.iracing.com/?p=293811": 1797893918708,
   "iracing-web:https://www.iracing.com/?p=293870": 1797978487822,
-  "iracing-web:https://www.iracing.com/?p=293815": 1798077148104
+  "iracing-web:https://www.iracing.com/?p=293815": 1798077148104,
+  "steam:1852363463759744": 1798125451847,
+  "steam:1852363463759746": 1798125451847
  },
  "seededSources": [
   "steamnews:acevo",
@@ -315,7 +317,20 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "Happy Holidays from Assetto Corsa",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759744"
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "official",
+   "title": "Happy Holidays from Assetto Corsa",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759746"
+  }
+ ],
  "recent": [
   {
    "game": "Assetto Corsa Rally",
@@ -442,6 +457,20 @@
    "title": "iRacing Weekly Tune-in | eSports & Community Events | December 24th to December 31st, 2026",
    "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-24th-to-december-31st-2026/",
    "sentAt": 1798077148104
+  },
+  {
+   "game": "Assetto Corsa EVO",
+   "kind": "official",
+   "title": "Happy Holidays from Assetto Corsa",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759744",
+   "sentAt": 1798125451847
+  },
+  {
+   "game": "Assetto Corsa Rally",
+   "kind": "official",
+   "title": "Happy Holidays from Assetto Corsa",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759746",
+   "sentAt": 1798125451847
   }
  ],
  "lastDigest": "2026-12-24",
