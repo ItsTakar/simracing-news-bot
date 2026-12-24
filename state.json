@@ -242,7 +242,8 @@
   "iracing-web:https://www.iracing.com/?p=293870": 1797978487822,
   "iracing-web:https://www.iracing.com/?p=293815": 1798077148104,
   "steam:1852363463759744": 1798125451847,
-  "steam:1852363463759746": 1798125451847
+  "steam:1852363463759746": 1798125451847,
+  "iracing-web:https://www.iracing.com/?p=293872": 1798145063999
  },
  "seededSources": [
   "steamnews:acevo",
@@ -329,100 +330,15 @@
    "kind": "official",
    "title": "Happy Holidays from Assetto Corsa",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759746"
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Sports Car Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/"
   }
  ],
  "recent": [
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa Rally complete car list 2026",
-   "url": "https://traxion.gg/assetto-corsa-rally-car-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa Rally stage list 2026",
-   "url": "https://traxion.gg/assetto-corsa-rally-stage-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "Updated: Complete iRacing car list 2026",
-   "url": "https://traxion.gg/complete-iracing-car-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "iRacing",
-   "kind": "advance",
-   "title": "Updated: Complete iRacing track list 2026",
-   "url": "https://traxion.gg/every-track-available-to-race-on-iracing/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Updated: Assetto Corsa EVO complete track list 2026",
-   "url": "https://traxion.gg/assetto-corsa-evo-complete-track-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Updated: Le Mans Ultimate complete car list 2026",
-   "url": "https://traxion.gg/le-mans-ultimate-complete-car-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "Le Mans Ultimate",
-   "kind": "advance",
-   "title": "Updated: Le Mans Ultimate complete track list 2026",
-   "url": "https://traxion.gg/le-mans-ultimate-complete-track-list/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "THIS WEEK: THE Production Car Challenge at VIR | Special Event",
-   "url": "https://www.iracing.com/this-week-the-production-car-challenge-at-vir-special-event/",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "Update 0.10.2 is OUT NOW",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729671",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "2027 Season 1 Patch 1 Release",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730086",
-   "sentAt": 1797521245349
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "eNASCAR Coca-Cola iRacing Series schedule, format refined for 18th season in 2027",
-   "url": "https://www.iracing.com/enascar-coca-cola-iracing-series-schedule-format-refined-for-18th-season-in-2027/",
-   "sentAt": 1797537070713
-  },
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "advance",
-   "title": "Latest Assetto Corsa EVO update addresses free-roam bugs",
-   "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs/",
-   "sentAt": 1797537070713
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Short Track Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-short-track-ladder/",
-   "sentAt": 1797537070713
-  },
   {
    "game": "iRacing",
    "kind": "official",
@@ -471,6 +387,13 @@
    "title": "Happy Holidays from Assetto Corsa",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759746",
    "sentAt": 1798125451847
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Career Mode // Sports Car Ladder",
+   "url": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
+   "sentAt": 1798145063999
   }
  ],
  "lastDigest": "2026-12-24",
