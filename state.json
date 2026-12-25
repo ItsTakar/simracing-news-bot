@@ -318,26 +318,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Assetto Corsa EVO",
-   "kind": "official",
-   "title": "Happy Holidays from Assetto Corsa",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759744"
-  },
-  {
-   "game": "Assetto Corsa Rally",
-   "kind": "official",
-   "title": "Happy Holidays from Assetto Corsa",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759746"
-  },
-  {
-   "game": "iRacing",
-   "kind": "official",
-   "title": "iRacing Career Mode // Sports Car Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "iRacing",
@@ -396,7 +377,7 @@
    "sentAt": 1798145063999
   }
  ],
- "lastDigest": "2026-12-24",
+ "lastDigest": "2026-12-25",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
