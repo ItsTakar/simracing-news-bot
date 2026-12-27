@@ -243,7 +243,8 @@
   "iracing-web:https://www.iracing.com/?p=293815": 1798077148104,
   "steam:1852363463759744": 1798125451847,
   "steam:1852363463759746": 1798125451847,
-  "iracing-web:https://www.iracing.com/?p=293872": 1798145063999
+  "iracing-web:https://www.iracing.com/?p=293872": 1798145063999,
+  "traxion:https://traxion.gg/?p=111436": 1798405136921
  },
  "seededSources": [
   "steamnews:acevo",
@@ -318,7 +319,14 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
+ "today": [
+  {
+   "game": "Assetto Corsa",
+   "kind": "advance",
+   "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod",
+   "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod/"
+  }
+ ],
  "recent": [
   {
    "game": "iRacing",
@@ -368,6 +376,13 @@
    "title": "iRacing Career Mode // Sports Car Ladder",
    "url": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
    "sentAt": 1798145063999
+  },
+  {
+   "game": "Assetto Corsa",
+   "kind": "advance",
+   "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod",
+   "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod/",
+   "sentAt": 1798405136921
   }
  ],
  "lastDigest": "2026-12-27",
