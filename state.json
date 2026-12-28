@@ -319,14 +319,7 @@
   "iracing": [],
   "rf2": []
  },
- "today": [
-  {
-   "game": "Assetto Corsa",
-   "kind": "advance",
-   "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod",
-   "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod/"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "game": "iRacing",
@@ -385,7 +378,7 @@
    "sentAt": 1798405136921
   }
  ],
- "lastDigest": "2026-12-27",
+ "lastDigest": "2026-12-28",
  "updateOffset": 650236579,
  "commandsRegistered": true
 }
