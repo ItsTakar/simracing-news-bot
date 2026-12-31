@@ -245,7 +245,8 @@
   "steam:1852363463759746": 1798125451847,
   "iracing-web:https://www.iracing.com/?p=293872": 1798145063999,
   "traxion:https://traxion.gg/?p=111436": 1798405136921,
-  "iracing-web:https://www.iracing.com/?p=293812": 1798507541900
+  "iracing-web:https://www.iracing.com/?p=293812": 1798507541900,
+  "iracing-web:https://www.iracing.com/?p=293816": 1798759748628
  },
  "seededSources": [
   "steamnews:acevo",
@@ -320,15 +321,15 @@
   "iracing": [],
   "rf2": []
  },
- "today": [],
- "recent": [
+ "today": [
   {
    "game": "iRacing",
    "kind": "official",
-   "title": "iRacing Career Mode // Sports Car Ladder",
-   "url": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
-   "sentAt": 1798145063999
-  },
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | January 1st to January 5th, 2027",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-january-1st-to-january-5th-2027/"
+  }
+ ],
+ "recent": [
   {
    "game": "Assetto Corsa",
    "kind": "advance",
@@ -342,6 +343,13 @@
    "title": "This Week in iRacing | December 29th, 2026 to January 4th, 2027",
    "url": "https://www.iracing.com/this-week-in-iracing-december-29th-2026-to-january-4th-2027/",
    "sentAt": 1798507541900
+  },
+  {
+   "game": "iRacing",
+   "kind": "official",
+   "title": "iRacing Weekly Tune-in | eSports & Community Events | January 1st to January 5th, 2027",
+   "url": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-january-1st-to-january-5th-2027/",
+   "sentAt": 1798759748628
   }
  ],
  "lastDigest": "2026-12-31",
